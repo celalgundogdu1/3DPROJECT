@@ -37,7 +37,7 @@ Eğitim ve kişisel kullanım amacıyla **serbestçe kullanılabilir**, değişt
 Lisans detayları için `LICENSE` dosyasına bakabilirsiniz.
 
 ---
-# 🧱 rotating 3D rectangular prism (OpenGL)
+# 🧱 Rotating 3D Rectangular Prism (OpenGL)
 
 ## 🇬🇧 English Description
 
